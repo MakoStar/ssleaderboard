@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/game-2.2.0-blueviolet?style=flat-square" alt="game" />
 </p>
 
-<sub>Last updated · 2026-12-19T09:01:13.288Z (UTC)</sub>
+<sub>Last updated · 2026-12-19T09:11:12.969Z (UTC)</sub>
 
 </div>
 
