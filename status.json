@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-22T03:10:57.331Z",
+    "updatedAt": "2026-12-22T03:21:10.451Z",
     "regions": {
         "CN": {
             "status": 1,
@@ -14,9 +14,9 @@
             "status": 1,
             "launcherVersion": "1.6.0",
             "clientVersion": "2.0.0",
-            "gameVersion": "2.2.0",
-            "patchVersion": 154,
-            "hotfixVersion": 12,
+            "gameVersion": "2.3.0",
+            "patchVersion": 155,
+            "hotfixVersion": 14,
             "message": "Servers are currently undergoing maintenance, which is expected to be completed by Dec. 22, 2026 02:00 (UTC-7). For the latest updates, please check our social media channels."
         },
         "JP": {
@@ -32,9 +32,9 @@
             "status": 1,
             "launcherVersion": "1.6.0",
             "clientVersion": "2.0.0",
-            "gameVersion": "2.2.0",
-            "patchVersion": 163,
-            "hotfixVersion": 15,
+            "gameVersion": "2.3.0",
+            "patchVersion": 164,
+            "hotfixVersion": 17,
             "message": "[서버 점검 진행 중] 현재 서버 점검이 진행 중입니다. 점검 시간: 금일 12:00 ~ 18:00 서비스 이용에 불편을 드려 진심으로 죄송합니다."
         },
         "TW": {

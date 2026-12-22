@@ -5,10 +5,10 @@
 <p>
   <img src="https://img.shields.io/badge/regions-5-blue?style=flat-square" alt="regions" />
   <img src="https://img.shields.io/badge/maintenance-5-red?style=flat-square" alt="maintenance" />
-  <img src="https://img.shields.io/badge/game-2.2.0-blueviolet?style=flat-square" alt="game" />
+  <img src="https://img.shields.io/badge/game-mixed-blueviolet?style=flat-square" alt="game" />
 </p>
 
-<sub>Last updated · 2026-12-22T03:10:57.331Z (UTC)</sub>
+<sub>Last updated · 2026-12-22T03:21:10.451Z (UTC)</sub>
 
 </div>
 
@@ -39,9 +39,9 @@
       <td align="left"><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f534.png" width="16" height="16" alt="●" /> Maintenance</td>
       <td><code>v1.6.0</code></td>
       <td><code>v2.0.0</code></td>
-      <td><code>v2.2.0</code></td>
-      <td><code>v154</code></td>
-      <td><code>p12</code></td>
+      <td><code>v2.3.0</code></td>
+      <td><code>v155</code></td>
+      <td><code>p14</code></td>
     </tr>
     <tr align="center">
       <td><b>JP</b></td>
@@ -57,9 +57,9 @@
       <td align="left"><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f534.png" width="16" height="16" alt="●" /> 점검 중</td>
       <td><code>v1.6.0</code></td>
       <td><code>v2.0.0</code></td>
-      <td><code>v2.2.0</code></td>
-      <td><code>v163</code></td>
-      <td><code>p15</code></td>
+      <td><code>v2.3.0</code></td>
+      <td><code>v164</code></td>
+      <td><code>p17</code></td>
     </tr>
     <tr align="center">
       <td><b>TW</b></td>
