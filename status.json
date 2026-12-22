@@ -1,13 +1,13 @@
 {
-    "updatedAt": "2026-12-22T03:21:10.451Z",
+    "updatedAt": "2026-12-22T03:31:02.072Z",
     "regions": {
         "CN": {
             "status": 1,
             "launcherVersion": "1.3.0",
             "clientVersion": "2.0.0",
-            "gameVersion": "2.2.0",
-            "patchVersion": 154,
-            "hotfixVersion": 14,
+            "gameVersion": "2.3.0",
+            "patchVersion": 155,
+            "hotfixVersion": 16,
             "message": "服务器维护中，预计结束时间： 2026-12-22 17:00:00"
         },
         "EN": {
@@ -23,9 +23,9 @@
             "status": 1,
             "launcherVersion": "1.6.0",
             "clientVersion": "2.0.0",
-            "gameVersion": "2.2.0",
-            "patchVersion": 156,
-            "hotfixVersion": 13,
+            "gameVersion": "2.3.0",
+            "patchVersion": 157,
+            "hotfixVersion": 15,
             "message": "ただいまメンテナンスを実施しております。\n◆実施日時\n12/22(火)12:00～18:00(予定)\n※時刻は前後する場合があります\nご協力のほどお願いいたします。\n「ステラソラ」運営チーム"
         },
         "KR": {
@@ -41,9 +41,9 @@
             "status": 1,
             "launcherVersion": "1.8.2",
             "clientVersion": "2.0.0",
-            "gameVersion": "2.2.0",
-            "patchVersion": 161,
-            "hotfixVersion": 12,
+            "gameVersion": "2.3.0",
+            "patchVersion": 162,
+            "hotfixVersion": 14,
             "message": "伺服器維護中，預計17:00開服..."
         }
     }
