@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/game-2.3.0-blueviolet?style=flat-square" alt="game" />
 </p>
 
-<sub>Last updated · 2026-12-22T12:10:43.307Z (UTC)</sub>
+<sub>Last updated · 2026-12-22T12:20:54.350Z (UTC)</sub>
 
 </div>
 
@@ -31,8 +31,8 @@
       <td><code>v1.3.0</code></td>
       <td><code>v2.0.0</code></td>
       <td><code>v2.3.0</code></td>
-      <td><code>v155</code></td>
-      <td><code>p16</code></td>
+      <td><code>v157</code></td>
+      <td><code>p17</code></td>
     </tr>
     <tr align="center">
       <td><b>EN</b></td>
@@ -40,8 +40,8 @@
       <td><code>v1.6.0</code></td>
       <td><code>v2.0.0</code></td>
       <td><code>v2.3.0</code></td>
-      <td><code>v155</code></td>
-      <td><code>p14</code></td>
+      <td><code>v157</code></td>
+      <td><code>p15</code></td>
     </tr>
     <tr align="center">
       <td><b>JP</b></td>
@@ -49,8 +49,8 @@
       <td><code>v1.6.0</code></td>
       <td><code>v2.0.0</code></td>
       <td><code>v2.3.0</code></td>
-      <td><code>v157</code></td>
-      <td><code>p15</code></td>
+      <td><code>v159</code></td>
+      <td><code>p16</code></td>
     </tr>
     <tr align="center">
       <td><b>KR</b></td>
@@ -58,8 +58,8 @@
       <td><code>v1.6.0</code></td>
       <td><code>v2.0.0</code></td>
       <td><code>v2.3.0</code></td>
-      <td><code>v164</code></td>
-      <td><code>p17</code></td>
+      <td><code>v166</code></td>
+      <td><code>p18</code></td>
     </tr>
     <tr align="center">
       <td><b>TW</b></td>
@@ -67,8 +67,8 @@
       <td><code>v1.8.2</code></td>
       <td><code>v2.0.0</code></td>
       <td><code>v2.3.0</code></td>
-      <td><code>v162</code></td>
-      <td><code>p14</code></td>
+      <td><code>v164</code></td>
+      <td><code>p15</code></td>
     </tr>
   </tbody>
 </table>
