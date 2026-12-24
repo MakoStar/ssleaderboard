@@ -1,13 +1,13 @@
 {
-    "updatedAt": "2026-12-24T08:31:06.268Z",
+    "updatedAt": "2026-12-24T08:41:02.828Z",
     "regions": {
         "CN": {
             "status": 0,
             "launcherVersion": "1.3.0",
             "clientVersion": "2.0.0",
             "gameVersion": "2.3.0",
-            "patchVersion": 157,
-            "hotfixVersion": 17,
+            "patchVersion": 158,
+            "hotfixVersion": 18,
             "message": ""
         },
         "EN": {
@@ -24,8 +24,8 @@
             "launcherVersion": "1.6.0",
             "clientVersion": "2.0.0",
             "gameVersion": "2.3.0",
-            "patchVersion": 159,
-            "hotfixVersion": 16,
+            "patchVersion": 160,
+            "hotfixVersion": 17,
             "message": ""
         },
         "KR": {
@@ -33,8 +33,8 @@
             "launcherVersion": "1.6.0",
             "clientVersion": "2.0.0",
             "gameVersion": "2.3.0",
-            "patchVersion": 166,
-            "hotfixVersion": 18,
+            "patchVersion": 167,
+            "hotfixVersion": 19,
             "message": ""
         },
         "TW": {
@@ -42,8 +42,8 @@
             "launcherVersion": "1.8.2",
             "clientVersion": "2.0.0",
             "gameVersion": "2.3.0",
-            "patchVersion": 164,
-            "hotfixVersion": 15,
+            "patchVersion": 165,
+            "hotfixVersion": 16,
             "message": ""
         }
     }
