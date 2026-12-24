@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/game-2.3.0-blueviolet?style=flat-square" alt="game" />
 </p>
 
-<sub>Last updated · 2026-12-24T08:20:58.057Z (UTC)</sub>
+<sub>Last updated · 2026-12-24T08:31:06.268Z (UTC)</sub>
 
 </div>
 
@@ -41,8 +41,8 @@
       <td><code>v1.6.0</code></td>
       <td><code>v2.0.0</code></td>
       <td><code>v2.3.0</code></td>
-      <td><code>v157</code></td>
-      <td><code>p15</code></td>
+      <td><code>v158</code></td>
+      <td><code>p16</code></td>
     </tr>
     <tr align="center">
       <td><b>JP</b></td>

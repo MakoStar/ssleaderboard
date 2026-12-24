@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-24T08:20:58.057Z",
+    "updatedAt": "2026-12-24T08:31:06.268Z",
     "regions": {
         "CN": {
             "status": 0,
@@ -15,8 +15,8 @@
             "launcherVersion": "1.6.0",
             "clientVersion": "2.0.0",
             "gameVersion": "2.3.0",
-            "patchVersion": 157,
-            "hotfixVersion": 15,
+            "patchVersion": 158,
+            "hotfixVersion": 16,
             "message": ""
         },
         "JP": {
